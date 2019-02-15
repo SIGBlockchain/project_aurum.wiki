@@ -1,4 +1,4 @@
-# Welcome to the Project aurum wiki!
+**Welcome to the Project aurum wiki!**
 
 All user documentation and user guides are currently pending development.
 
