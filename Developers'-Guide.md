@@ -1,1 +1,1 @@
-This page is the entry point for UIC developers to begin working on Project Aurum. Developers here refer to the hands-on: who are interested in build, develop, debug, submit a bug report or pull request or contribute code to go-ethereum.
+This page is the entry point for UIC developers to begin working on Project Aurum. Developers here refer to the hands-on: who are interested in build, develop, debug, submit a bug report or pull request or contribute code to Project Aurum.
