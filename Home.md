@@ -1,4 +1,4 @@
-# Welcome to the project_aurum wiki!
+# Welcome to the Project aurum wiki!
 
 All user documentation and user guides are currently pending development.
 
@@ -8,7 +8,7 @@ The sidebar lists all pages.
 
 Important entry points:
 
-Developer Checklist
+[Developer Guide](https://github.com/SIGBlockchain/project_aurum/wiki/Developers'-Guide)
 
 
 
