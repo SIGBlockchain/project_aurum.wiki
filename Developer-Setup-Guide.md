@@ -11,6 +11,12 @@ Visit the [Go Downloads page](https://golang.org/dl/) and download the Microsoft
 Get [Git for Windows](https://git-scm.com/download/win)
 ## Installing Github Desktop (recommended)
 Visit the [Github Desktop page](https://desktop.github.com/) and download Github Desktop.
+## Cloning the Repository
+### Github Desktop
+### Git Bash
+### Powershell
+### Command Prompt
+
 
 # Mac OS
 
