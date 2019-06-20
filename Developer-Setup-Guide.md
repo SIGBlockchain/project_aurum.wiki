@@ -5,13 +5,16 @@
 [Linux](#Linux)
 
 # Windows
-## Installing Go
+## Go
+### Installing Go
 Visit the [Go Downloads page](https://golang.org/dl/) and download the Microsoft Windows featured download file.
-## Installing Git
+## Git
+### Installing Git
 Go to the [Git Downloads page](https://git-scm.com/downloads) and download Git for Windows.
-## Installing Github Desktop (recommended)
+### Installing Github Desktop (recommended)
 Visit the [Github Desktop page](https://desktop.github.com/) and download Github Desktop.
-## Cloning the Repository
+## Aurum
+### Cloning the Repository
 ### Github Desktop
 ### Git Bash
 ### Powershell
