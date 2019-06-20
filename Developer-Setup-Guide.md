@@ -14,9 +14,8 @@ Go to the [Git Downloads page](https://git-scm.com/downloads) and download Git f
 ### Installing Github Desktop (recommended)
 Visit the [Github Desktop page](https://desktop.github.com/) and download Github Desktop.
 ## Aurum
-### Cloning the Repository
 ### Github Desktop
-### Git Bash
+### Github Bash
 ### Powershell
 ### Command Prompt
 
