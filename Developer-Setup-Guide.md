@@ -1,4 +1,3 @@
-# Setting up Development Environment
 The purpose of this page is to instruct new developers on how to get started working on Project Aurum.
 
 [Windows](#Windows)
