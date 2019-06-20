@@ -29,11 +29,10 @@ Go to the [Git Downloads page](https://git-scm.com/downloads) and download Git f
 ### Installing Github Desktop (recommended)
 Visit the [Github Desktop page](https://desktop.github.com/) and download Github Desktop.
 ## Aurum
-### Github Desktop
-### Github Bash
-### Powershell
-### Command Prompt
+### Geting the repository
+In powershell or command-prompt, run `go get github.com/SIGBlockchain/project_aurum`.
 
+Go to your `GOPATH`, then confirm you have pulled down the project by navigating to the directory `GOPATH\src\github.com\SIGBlockchain\project_aurum`.
 
 # Mac OS
 
