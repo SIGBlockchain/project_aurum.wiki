@@ -23,18 +23,36 @@ You can also run a command:
 
 
 This is where your `GOPATH` is set by default. If you wish to change your `GOPATH`, follow [these instructions.](https://github.com/golang/go/wiki/SettingGOPATH)
+
 ## Git
 ### Installing Git
 Go to the [Git Downloads page](https://git-scm.com/downloads) and download Git for Windows.
 ### Installing Github Desktop (recommended)
 Visit the [Github Desktop page](https://desktop.github.com/) and download Github Desktop.
+
+## VSCode (Recommended)
+### Installation
+Most of the current developers use VSCode. While it isn't a requirement for development, it is recommended because it integrates nicely with Github Desktop and it has good support for Go.
+
+To install VSCode, visit the [Visual Studio Code download page](https://code.visualstudio.com/download) and download VSCode for Windows.
+
 ## Aurum
-### Geting the repository
+### Getting the repository
 Open Git Bash and run `go get github.com/SIGBlockchain/project_aurum/...`
 
 Go to your `GOPATH`, then confirm you have pulled down the project by navigating to the directory `GOPATH\src\github.com\SIGBlockchain\project_aurum`
 
-## Installing VSCode
+### Additional repos
+You will also need two other packages to make Aurum work. Back in Git Bash, run:
+- `go get github.com/pborman/getopt`
+- `go get github.com/mattn/go-sqlite3`
+
+Confirm you have the `pborman` and `mattn` folders in your `GOPATH\src\github.com\` directory.
+
+Note that you will need a `gcc` compiler installed in order to run `sqlite3`. In the likely case you are unable to run Aurum because you don't have one, simply follow [these instructions](https://github.com/mattn/go-sqlite3#windows) and you should be good to go. 
+
+
+
 
 # Mac OS
 
