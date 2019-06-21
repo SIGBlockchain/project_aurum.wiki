@@ -37,6 +37,8 @@ Most of the current developers use VSCode. While it isn't a requirement for deve
 
 To install VSCode, visit the [Visual Studio Code download page](https://code.visualstudio.com/download) and download VSCode for Windows.
 
+Make sure you also get the Go extension from the VSCode marketplace. You can follow [these directions](https://code.visualstudio.com/docs/editor/extension-gallery) to see how to download extensions.
+
 ![aurum](https://raw.githubusercontent.com/SIGBlockchain/project_aurum/master/assets/aurumLogocropped.png)
 ## Aurum
 ### Getting the repository
