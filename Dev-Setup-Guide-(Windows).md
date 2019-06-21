@@ -1,14 +1,10 @@
-The purpose of this page is to instruct new developers on how to get started working on Project Aurum.
+The purpose of this page is to instruct new developers on how to get started working on Project Aurum on a Windows machine.
 
-[Go](#Windows)
+* [Go](#Windows)
+* [Git](#Git)
+* [VSCode](#VSCode-Recommended)
+* [Aurum](#Aurum)
 
-[Git](#Git)
-
-[VSCode](#VSCode-Recommended)
-
-[Aurum](#Aurum)
-
-# Windows
 ![golang gopher](https://i.pinimg.com/originals/aa/0a/d0/aa0ad0954496b210a269e22a9acbd438.png)
 ## Go
 ### Installing Go
