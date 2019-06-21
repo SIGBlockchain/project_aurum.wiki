@@ -1,12 +1,15 @@
 The purpose of this page is to instruct new developers on how to get started working on Project Aurum.
 
-[Windows](#Windows)
+[Go](#Windows)
 
-[Mac OS](#Mac-OS)
+[Git](#Git)
 
-[Linux](#Linux)
+[VSCode](#VSCode-Recommended)
+
+[Aurum](#Aurum)
 
 # Windows
+![golang gopher](https://i.pinimg.com/originals/aa/0a/d0/aa0ad0954496b210a269e22a9acbd438.png)
 ## Go
 ### Installing Go
 Visit the [Go Downloads page](https://golang.org/dl/) and download the Microsoft Windows featured download file.
@@ -24,18 +27,21 @@ You can also run a command:
 
 This is where your `GOPATH` is set by default. If you wish to change your `GOPATH`, follow [these instructions.](https://github.com/golang/go/wiki/SettingGOPATH)
 
+![git](https://pbs.twimg.com/profile_images/603998639879524353/hsgXEiRX.png)
 ## Git
 ### Installing Git
 Go to the [Git Downloads page](https://git-scm.com/downloads) and download Git for Windows.
 ### Installing Github Desktop (recommended)
 Visit the [Github Desktop page](https://desktop.github.com/) and download Github Desktop.
 
+![vscode](https://code.visualstudio.com/assets/favicon.ico)
 ## VSCode (Recommended)
 ### Installation
 Most of the current developers use VSCode. While it isn't a requirement for development, it is recommended because it integrates nicely with Github Desktop and it has good support for Go.
 
 To install VSCode, visit the [Visual Studio Code download page](https://code.visualstudio.com/download) and download VSCode for Windows.
 
+![aurum](https://raw.githubusercontent.com/SIGBlockchain/project_aurum/master/assets/aurumLogocropped.png)
 ## Aurum
 ### Getting the repository
 Open Git Bash and run `go get github.com/SIGBlockchain/project_aurum/...`
@@ -50,10 +56,3 @@ You will also need two other packages to make Aurum work. Back in Git Bash, run:
 Confirm you have the `pborman` and `mattn` folders in your `GOPATH\src\github.com\` directory.
 
 Note that you will need a `gcc` compiler installed in order to run `sqlite3`. In the likely case you are unable to run Aurum because you don't have one, simply follow [these instructions](https://github.com/mattn/go-sqlite3#windows) and you should be good to go. 
-
-
-
-
-# Mac OS
-
-# Linux
