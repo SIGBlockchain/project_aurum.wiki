@@ -26,4 +26,8 @@ To update your wallet, run:
 
 where the x's represent the `ip:port` of the producer.
 
-This will send an account info request to the producer. If 
+This will send an account info request to the producer. If your wallet was not made pre-genesis your wallet will probably not be recognized on the blockchain. If your wallet was made post-genesis, then your wallet will only be registered once someone sends Aurum to your wallet address and the block containing that contract has been produced. 
+
+Once your account is registered on the blockchain, you may run update as much as you wish. Assuming your wallet is out of sync with the blockchain, running `-u` will update the balance and state nonce of your wallet to the truth every time.
+
+## Sending Contracts
