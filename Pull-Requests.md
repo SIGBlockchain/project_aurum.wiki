@@ -7,5 +7,5 @@ A brief description of what the changes are or any problems the reviewer needs t
 ## Resolving merge conflicts
 ## Merging
 Make sure you select "Squash and Merge" as the merge option.
-## Close out the issue.
+## Closing out the issue
 Upon successfully merging, go to the issue relevant to the pull request and comment "Completed". Then hit `Close and comment`.
