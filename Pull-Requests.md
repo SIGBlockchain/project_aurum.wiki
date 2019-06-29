@@ -7,6 +7,7 @@ A brief description of what the changes are or any problems the reviewer needs t
 Make sure to select which project the pull request is relevant to.
 ## Milestone
 If the issue this pull request pertains to is part of a Milestone, select the milestone as well.
+## Request a Reviewer
 ## Travis
 ## Resolving merge conflicts
 ## Merging
