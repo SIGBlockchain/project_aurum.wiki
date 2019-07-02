@@ -43,5 +43,3 @@ Then install visual studio code:
 
 In your terminal run:
 
-`go get github.com/SIGBlockchain/project_aurum/...`
-
