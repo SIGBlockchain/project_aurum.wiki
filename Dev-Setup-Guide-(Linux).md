@@ -43,3 +43,13 @@ Then install visual studio code:
 
 In your terminal run:
 
+`go get github.com/SIGBlockchain/project_aurum/...`
+
+If you're encountering libc problems, run the following:
+
+`sudo apt-get update`
+`sudo apt-get install build-essential`
+
+Then try again.
+
+
