@@ -2,3 +2,21 @@ The purpose of this page is to instruct new developers on how to get started wor
 
 ## Go
 ### Installing Go
+Open a terminal and run:
+
+`wget https://storage.googleapis.com/golang/getgo/installer_linux`
+
+Navigate to the folder containing `installer_linux`. It should be in the same folder you ran the previous command or the `Downloads` folder. Then make it an executable by running:
+
+`chmod +x ./installer_linux`
+
+Finally, run the executable:
+
+`./installer_linux`
+
+To navigate to your go directory, run `cd ~/.go`. You can always check to see if it's in your current directory by running `l -a`.
+
+## Git
+### Installing Git
+
+
