@@ -25,7 +25,7 @@ Run the following commands:
 
 `sudo apt-get install git`
 
-You're done.
+That's all for git.
 
 ## VSCode
 ### Installing VSCode
@@ -52,4 +52,6 @@ If you're encountering libc problems, run the following:
 
 Then try again.
 
+Run `go env`. This should show your `GOPATH`. Navigate to `GOPATH/src/github.com` and verify you have the `SIGBlockchain` repository.
 
+You're all done!
