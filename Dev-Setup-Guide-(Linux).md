@@ -30,13 +30,7 @@ That's all for git.
 ## VSCode
 ### Installing VSCode
 
-First install `snap`:
-
-`sudo apt install snapd`
-
-Then install visual studio code:
-
-`sudo snap install --classic code
+Follow [these instructions.](https://computingforgeeks.com/install-visual-studio-code-on-ubuntu-18-04-linux-mint-19/)
 
 ## Aurum
 ### Getting the repository
