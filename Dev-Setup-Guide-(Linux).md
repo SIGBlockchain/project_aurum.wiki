@@ -19,4 +19,29 @@ To navigate to your go directory, run `cd ~/.go`. You can always check to see if
 ## Git
 ### Installing Git
 
+Run the following commands:
+
+`sudo apt-get update`
+
+`sudo apt-get install git`
+
+You're done.
+
+## VSCode
+### Installing VSCode
+
+First install `snap`:
+
+`sudo apt install snapd`
+
+Then install visual studio code:
+
+`sudo snap install --classic code
+
+## Aurum
+### Getting the repository
+
+In your terminal run:
+
+`go get github.com/SIGBlockchain/project_aurum/...`
 
