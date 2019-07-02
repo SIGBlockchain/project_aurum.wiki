@@ -46,11 +46,4 @@ Open Git Bash and run `go get github.com/SIGBlockchain/project_aurum/...`
 
 Go to your `GOPATH`, then confirm you have pulled down the project by navigating to the directory `GOPATH\src\github.com\SIGBlockchain\project_aurum`
 
-### Additional repos
-You will also need two other packages to make Aurum work. Back in Git Bash, run:
-- `go get github.com/pborman/getopt`
-- `go get github.com/mattn/go-sqlite3`
-
-Confirm you have the `pborman` and `mattn` folders in your `GOPATH\src\github.com\` directory.
-
 Note that you will need a `gcc` compiler installed in order to run `sqlite3`. In the likely case you are unable to run Aurum because you don't have one, simply follow [these instructions](https://github.com/mattn/go-sqlite3#windows) and you should be good to go. 
