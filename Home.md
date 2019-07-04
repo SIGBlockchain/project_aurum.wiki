@@ -14,6 +14,8 @@ If you're a developer looking to work on Aurum, follow the set up guide correspo
 - [Mac OS](https://github.com/SIGBlockchain/project_aurum/wiki/Dev-Setup-Guide-(Mac-OS))
 - [Linux](https://github.com/SIGBlockchain/project_aurum/wiki/Dev-Setup-Guide-(Linux))
 
+If you've never used Git before, check out the [Git wiki page.](https://github.com/SIGBlockchain/project_aurum/wiki/Git)
+
 If you're unfamiliar with Go, visit the [Go wiki page.](https://github.com/SIGBlockchain/project_aurum/wiki/Go)
 
 
