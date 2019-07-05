@@ -3,7 +3,8 @@
 * Contains wallet address and Github Id
 ### Webhook for Issue Events
 * Repo Id, Issue Id, Github Id, Description
-* Description should contain hex encoded serialized contract
+* Description should contain hex encoded serialized contract, expiry time
+* Fee should also be implemented
 ### Webhook for Pull Request Events
 * Repo Id, PR Id, Github Id, Description
 * Description should contain Issue Id
