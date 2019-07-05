@@ -6,3 +6,5 @@ List of Milestones for completing Phase 2 of Project Aurum (decentralized/permis
 * Validate Block
 * Send New Block
 
+Beyond MVP
+* Support for Contract Interface
