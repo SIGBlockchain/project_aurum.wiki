@@ -12,7 +12,7 @@ Aurum contracts have the following structure:
 The version number represents what protocol to use when evaluating a contract. If the version number has changed, there may be a different structure the rest of the contract is using, or perhaps there is a different way to process the contract. The version number allows us to have a mapping of different protocols to different versions.
 ### Sender Public Key
 The sender public key is a unique identifier that acts as an ambassador for the private key. It is safe to display publicly and cannot be unwound to retrieve the private key, although the reverse is possible. Think of the public key as a username, and the private key as a password. The sender public key is used to determine whether the signature was produced by the same private key that is represented by that public key. This validation is achieved through cryptographic signature verification. 
-### 
+### Signature Length
 The signature length represents the length in bytes of the next field which is the signature. The signature can be variable in length, so when parsing a serialized contract it is necessary to know where the signature begins and where it ends.
 ### Signature
 ### Recipient Wallet Address
