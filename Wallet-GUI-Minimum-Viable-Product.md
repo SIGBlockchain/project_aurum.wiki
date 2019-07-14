@@ -1,8 +1,7 @@
 List of GUI features for minimum viable product:
 
-* View for Wallet Address
-* View for Balance
-* Wallet Synchronization
+* Info - Wallet Address, Balance, State Nonce?
+* Update
 * Send Aurum
 
 Feature Extras
