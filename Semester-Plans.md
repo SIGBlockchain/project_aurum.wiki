@@ -12,6 +12,8 @@
 * Block query by hash request test
 * Block query by hash handler
 * Block query by hash handler test
+* Block query by hash response handler
+* Block query by hash response handler test
 * Add block query handler to main
 * Blockchain Synchronization
 * Blockchain Synchronization test
