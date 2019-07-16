@@ -17,6 +17,8 @@
 * Blockchain Synchronization test
 * Add synchronization to main
 
+### Block validation
+
 ### Endorsement
 * Endorsement endpoint
 * Endorsement request
@@ -44,4 +46,7 @@
 * Email notification registration handler test
 * Add email notification functionality to block production
 
-### Contract History API
+### Contract History
+* Contract history JSON file added for client
+* Write to contract history
+* Add to client main
