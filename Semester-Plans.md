@@ -1,4 +1,6 @@
 ## Phase 2
+### Public Endpoint get Peers
+* http://blockchain.acmapp.tech/
 ### Block query 
 * Block query endpoint
 * Block to JSON
