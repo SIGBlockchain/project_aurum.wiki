@@ -20,6 +20,7 @@
 * Check timestamp to be >= time elapsed since candidate last made the block
 * Function: Given a list of hashes, and a merkle hash validate the merkle hash from the list
 * Validate each contract, adding it to the merkle-validation list
+* Minting done here
 ### Endorsement
 * Endorsement endpoint
 * Endorsement request
