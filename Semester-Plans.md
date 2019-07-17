@@ -1,5 +1,5 @@
 ## Phase 2
-### Public Endpoint get Peers
+### Discover peers
 * http://blockchain.acmapp.tech/
 ### Block query 
 * Block query endpoint
