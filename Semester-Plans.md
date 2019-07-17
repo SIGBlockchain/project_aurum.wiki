@@ -13,10 +13,16 @@
 * Blockchain Synchronization
 * Add synchronization to main
 ### Block validation
+* Compare versions, check height, previous hash; check timestamp to be greater than previous block
+* Make table of all producers with last time they made a block in `metadata.db`
+* Check timestamp to be >= time elapsed since candidate last made the block
+* Function: Given a list of hashes, and a merkle hash validate the merkle hash from the list
+* Validate each contract, adding it to the merkle-validation list
 ### Endorsement
 * Endorsement endpoint
 * Endorsement request
 * Endorsement handler
+* Endorsement response handler
 * Add endorsement request to main
 * Add endorsement handler to main
 ### Height API
