@@ -2,19 +2,19 @@ The purpose of this page is to instruct new developers on how to get started wor
 
 ## Go
 ### Installing Go
-Open a terminal and run:
+Open a terminal and run `wget https://dl.google.com/go/go1.12.7.linux-amd64.tar.gz`
 
-`wget https://storage.googleapis.com/golang/getgo/installer_linux`
+Navigate to the directory containing the `tar` file and run `tar -xvf go1.12.7.linux-amd64.tar.gz`.
 
-Navigate to the folder containing `installer_linux`. It should be in the same folder you ran the previous command or the `Downloads` folder. Then make it an executable by running:
+This will create a `go/` directory.
 
-`chmod +x ./installer_linux`
+Set the `GOROOT` by running `export GOROOT=<path to go directory>` (use `pwd` to print current directory`)
 
-Finally, run the executable:
+Set the `GOPATH` by making a directory for your go projects wherever you'd like `mkdir go` then running `export GOPATH=<path to go projects>`.
 
-`./installer_linux`
+Finally run `export PATH=$GOPATH/bin:$GOROOT/bin:$PATH`
 
-To navigate to your go directory, run `cd ~/.go`. You can always check to see if it's in your current directory by running `l -a`.
+Verify installation by running `go env` and `go version`.
 
 ## Git
 ### Installing Git
