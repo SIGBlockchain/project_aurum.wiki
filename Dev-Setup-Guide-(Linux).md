@@ -2,7 +2,7 @@ The purpose of this page is to instruct new developers on how to get started wor
 
 ## Go
 ### Installing Go
-Follow thiese instructions: [Installing go on linux.](https://tecadmin.net/install-go-on-linuxmint/)
+Follow these instructions: [Installing go on linux.](https://tecadmin.net/install-go-on-linuxmint/)
 
 Verify installation by running `go env` and `go version`.
 
