@@ -2,17 +2,7 @@ The purpose of this page is to instruct new developers on how to get started wor
 
 ## Go
 ### Installing Go
-Open a terminal and run `wget https://dl.google.com/go/go1.12.7.linux-amd64.tar.gz`
-
-Navigate to the directory containing the `tar` file and run `tar -xvf go1.12.7.linux-amd64.tar.gz`.
-
-This will create a `go/` directory.
-
-Set the `GOROOT` by running `export GOROOT=<path to go directory>` (use `pwd` to print current directory`)
-
-Set the `GOPATH` by making a directory for your go projects wherever you'd like `mkdir go` then running `export GOPATH=<path to go projects>`.
-
-Finally run `export PATH=$GOPATH/bin:$GOROOT/bin:$PATH`
+Follow thiese instructions: [Installing go on linux.](https://tecadmin.net/install-go-on-linuxmint/)
 
 Verify installation by running `go env` and `go version`.
 
