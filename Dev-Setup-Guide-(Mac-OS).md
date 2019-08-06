@@ -1,9 +1,11 @@
 The purpose of this page is to instruct new developers on how to get started working on Project Aurum on a MAC OS X machine (10.14.5).
 
+# Note, if you wish to install and manage Go, VSCODE, and all other software via homebrew package manager, please click the table of contents link below and skip the Go, Git, and VSCode instructions
 * [Go](#Go)
 * [Git](#Git)
 * [VSCode](#VSCode-Recommended)
 * [Aurum](#Aurum)
+* [Homebrew installation of all software](#Homebrew-tutorial)
 
 ![golang gopher](https://i.pinimg.com/originals/aa/0a/d0/aa0ad0954496b210a269e22a9acbd438.png)
 ## Go
@@ -43,7 +45,8 @@ Open Git Bash and run `go get github.com/SIGBlockchain/project_aurum/...`
 
 Go to your `GOPATH`, then confirm you have pulled down the project by navigating to the directory `GOPATH\src\github.com\SIGBlockchain\project_aurum`
 
-#Further reading
+#Homebrew-tutorial
+##Further reading
 The following link is a great tutorial for installing Go via homebrew. Homebrew is a package manager that you can manage your go installation, vscode, and any other software you are likely to use for this project. Please visit the following link if you are interested (NOTE, please uninstall go and vscode before following this tutorial as there could be potential conflicts)
 
 [Tutorial for installing go and vscode via brew](https://medium.com/@AkyunaAkish/setting-up-a-golang-development-environment-mac-os-x-d58e5a7ea24f)
