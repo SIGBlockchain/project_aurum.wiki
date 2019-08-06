@@ -3,7 +3,7 @@ The purpose of this page is to instruct new developers on how to get started wor
 # Homebrew Note
 if you wish to install and manage Go, VSCODE, and all other software via homebrew package manager, please click the table of contents link below and skip the Go, Git, and VSCode instructions
 
-
+# 
 * [Go](#Go)
 * [Git](#Git)
 * [VSCode](#VSCode-Recommended)
