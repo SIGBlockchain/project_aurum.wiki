@@ -1,6 +1,7 @@
 ## Base Branch
 Pull requests should **always** have their base branch set to the `dev` branch.
 ## Title
+Preferably the name of the feature being added.
 ## Comment
 **Always** write "Issue #[the relevant issue number]" at the top with the number of the issue this Pull Request is pertaining to.
 
