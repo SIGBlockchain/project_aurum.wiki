@@ -79,3 +79,46 @@ func MyGETRequest(endpoint string) (*http.Request, error) {
 	return req, nil
 }
 ```
+Running the test in `requestTut_test.go` should now pass:
+```
+Running tool: /usr/bin/go test -timeout 30s requestTut -run ^(TestMyGETRequest)$
+
+ok  	requestTut	0.009s
+Success: Tests passed.
+```
+To see how this request would be used in a `main` function, we can create one in `requestTut.go`:
+```
+package main // Change package to be a main package
+...
+func main() {
+	// We'll use this website as an endpoint
+	endpoint := "http://httpstat.us/200"
+
+	// Here we use our function to build a GET request
+	req, err := MyGETRequest(endpoint)
+	if err != nil {
+		panic(err)
+	}
+
+	// This creates a client that will launch our request
+	cli := new(http.Client)
+
+	// "cli.Do" will launch our request and immediately
+	// return whatever respone is sent back from the target
+	resp, err := cli.Do(req)
+	if err != nil {
+		panic(err)
+	}
+
+	// The response has a status code, which describes
+	// the condition of the handling that happened
+	// at the target. You may be familiar with 404
+	// errors, also known as the StatusNotFound Code.
+	// In this case, the status code should be a 200,
+	// which is a StatusOK code, meaning everything
+	// is fine.
+	fmt.Printf("Response code: %d\n", resp.StatusCode)
+}
+```
+Now running `go run requestTut.go` will give us this output:
+`Response code: 200`
