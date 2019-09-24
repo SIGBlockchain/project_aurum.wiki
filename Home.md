@@ -8,7 +8,7 @@ Project Aurum is a blockchain built from scratch by a group of University of Ill
 ## Getting Started
 ### Blockchain - What is it?
 To learn about blockchain, head on over to our [blockchain wiki page.](https://github.com/SIGBlockchain/project_aurum/wiki/Blockchain) 
-### New: Aurum - Simply Explained
+### Aurum - Simply Explained
 For a high level explanation of how Aurum works, check out [this wiki page](https://github.com/SIGBlockchain/project_aurum/wiki/Aurum).
 ### Developers
 If you're a developer looking to work on Aurum, follow the set up guide corresponding to your machine's operating system:
