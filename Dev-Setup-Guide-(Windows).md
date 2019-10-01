@@ -42,7 +42,7 @@ Make sure you also get the Go extension from the VSCode marketplace. You can fol
 ![aurum](https://raw.githubusercontent.com/SIGBlockchain/project_aurum/master/assets/aurumLogocropped.png)
 ## Aurum
 ### Getting the repository
-Open Git Bash and run `go get github.com/SIGBlockchain/project_aurum/...`
+Open Git Bash and run `go get -v github.com/SIGBlockchain/project_aurum/...`
 
 Go to your `GOPATH`, then confirm you have pulled down the project by navigating to the directory `GOPATH\src\github.com\SIGBlockchain\project_aurum`
 
