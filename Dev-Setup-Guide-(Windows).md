@@ -47,3 +47,9 @@ Open Git Bash and run `go get -v github.com/SIGBlockchain/project_aurum/...`
 Go to your `GOPATH`, then confirm you have pulled down the project by navigating to the directory `GOPATH\src\github.com\SIGBlockchain\project_aurum`
 
 Note that you will need a `gcc` compiler installed in order to run `sqlite3`. In the likely case you are unable to run Aurum because you don't have one, simply follow [these instructions](https://github.com/mattn/go-sqlite3#windows) and you should be good to go. 
+
+## Ubuntu for Windows
+As of October 2019, everyone who codes on windows will require either Ubuntu for Windows or Windows Subsystem for Linux to be able to run linux commands/scripts on their windows machine.
+
+### Ubuntu
+- https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows#0
